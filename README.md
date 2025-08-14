@@ -1,0 +1,2 @@
+# PR_Lenovo_Yoga_Tab_CM_GDN_Banner_300x600
+PR_Lenovo_Yoga_Tab_CM_GDN_Banner_300x600
